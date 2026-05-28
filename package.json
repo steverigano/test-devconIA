@@ -1,0 +1,20 @@
+{
+  "name": "webhook-delivery-service",
+  "version": "0.1.0",
+  "description": "Webhook delivery service built for Bun + SQLite. Accepts events via HTTP, delivers to registered subscribers with retries, HMAC signing, and operator controls.",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "example": "bun run examples/flaky-subscriber.ts",
+    "typecheck": "bun run --bun tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "bun-types": "latest"
+  },
+  "engines": {
+    "bun": ">=1.2.0"
+  }
+}
